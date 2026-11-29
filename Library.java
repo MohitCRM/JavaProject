@@ -112,6 +112,7 @@ public class Library
 
     public void advance(int days)
     {
+        if(days<=0) return;
         currentDay += days;
         System.out.println("OK today is day " + currentDay);
     }
